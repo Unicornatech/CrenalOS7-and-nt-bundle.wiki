@@ -34,11 +34,20 @@ heres what it looks like
 
 
 
-error
+error stop113324
+this means a virus is in your system
+example
+STOP
+ Something dangerous has been detected and crenal OS has stopped execution of the system
+ error code: Stop113324
+ Why is this here?
+ Well its because the sesf feature has detected a malicious program on your computer 
+ We recommend  scanning the system to make sure that all malicous software is deleted
+this shouldn't take too long
 
 
 
 
 
 
-
+Thats all
